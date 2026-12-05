@@ -43,7 +43,7 @@
     "ts-node": "^10.9.2",
     "jest": "^29.7.0",
     "ts-jest": "^29.2.4",
-    "@modelcontextprotocol/inspector": "^0.1.0"
+    "@modelcontextprotocol/inspector": "^2.0.0"
   },
   "files": [
     "dist",
